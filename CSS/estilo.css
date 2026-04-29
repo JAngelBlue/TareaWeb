@@ -1,0 +1,73 @@
+
+body{
+  margin: 20px;
+  background-color: #3c0146;
+  color: rgb(255, 255, 255);
+}
+.header {
+  display: flex;   
+  padding: 25px;
+  gap: 20px;  
+  border-style: solid; 
+  border-radius: 25px;  
+}
+.fotodeinicio {
+  width: 20%;
+  border-radius: 10px;  
+}
+.tituloinicial h1 {
+  margin: 0;
+  font-size: 40px;
+  text-align: center;
+}
+.frase {
+  margin-top: 10px;
+  color: #ccc;
+  font-size: 18px;
+  font-family: cursive;
+  text-align: center;
+}
+.tablainicio{
+    width: 95%;
+    border-style: solid;
+    border-radius: 25px;
+    border-color: rgb(255, 255, 255);
+}
+td{
+    text-align: center;
+    padding: 20px;}
+.ainicio{
+    color: aliceblue;
+    text-align: center;
+    font-size: 20px;}
+.fotohome{
+  width: 90%;
+  margin: 40px;
+  border-style: solid;
+  border-radius: 25px;
+}
+
+.footer {
+  background-color: #1b1b1b;
+  text-align: center;
+  padding: 10px;
+  margin-top: 50px;
+  font-size: 14px;
+  border-style:solid;
+  border-radius: 25px;
+}
+.personaje{
+  width: 50%;
+  border-radius: 25px;
+}
+.tablapersonajes{
+  border-style: solid;
+  border-color: aliceblue;
+  border-radius: 25px;
+  margin: 50px;
+}
+.sistemasoperativos{
+  border-style: solid;
+  border-color: white;
+}
+
